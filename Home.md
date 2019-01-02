@@ -56,6 +56,12 @@ styles:
 - component styling
   - see business, works the same except subcomponents less likely
 
+
+Questions:
+- Where do layouts go?
+
+#### Current proposed layout of code
+```
 src
   components
     games
@@ -71,6 +77,4 @@ src
       ...
     styles
       common.styles.js
-    
-Questions:
-- Where do layouts go?
+```
