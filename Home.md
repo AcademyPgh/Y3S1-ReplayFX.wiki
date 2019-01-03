@@ -1,6 +1,15 @@
-### Code concepts and organizaton
+### Code concepts and organization
 
-**Features**
+* Concepts
+  * [Features](#Features)
+  * [Components](#Components)
+  * [Screens](#Screens)
+  * [Styles](#Styles)
+* Other
+  * [Questions](#Questions)
+  * [Current proposed layout of code](#current-proposed-layout-of-code)
+
+#### Features
 - like games, vendors.
 - These are business objects that belong to the 'convention logic' space. 
 - They won't be reused elsewhere; they are self-contained and fully replaceable
@@ -29,20 +38,20 @@
         - would GameDetails need to know about locations to link to its location?
       - where does data fetching happen?
 
-**Component**
-- reusable useful thing.
+#### Components
+- reusable useful things.
 - Examples:
   - promo
   - title/description (perhaps as two separate)
     - used in games and also events
 
-**Screens**
+#### Screens
 - react native thing.
 - this is what is routed to
 - how do subscreens?
 - are we using these any more or trying to get rid of them?
 
-**Styles**
+#### Styles
 - common
   - lives in `utils/common.styles.js`
   - Name these according to their function, not their values.
