@@ -42,8 +42,8 @@
 - reusable useful things.
 - Examples:
   - promo
-  - title/description (perhaps as two separate)
-    - used in games and also events
+  - AppText (with basic default styling)
+  - TitleText (with title default styling)
 
 #### Screens
 - react native thing.
